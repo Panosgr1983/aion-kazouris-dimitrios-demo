@@ -214,6 +214,12 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 .people-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .people-grid figure:hover img{transform:scale(1.04)}
 @media(max-width:900px){.clinic-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.clinic-grid .cl0{grid-column:span 2;grid-row:span 1}.people-grid{grid-template-columns:1fr}}
+/* philosophy */
+.phil{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.ph{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.ph b{display:block;font-family:var(--font-d),serif;font-size:1.6rem;color:color-mix(in srgb,var(--accent) 45%,transparent);margin-bottom:10px}
+.ph h3{font-size:1.02rem;margin-bottom:8px}
+.ph p{font-size:.9rem;color:color-mix(in srgb,var(--ink) 70%,transparent)}
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));grid-auto-rows:180px;gap:12px}
 .gal figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
@@ -249,7 +255,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   <button class="hero-arrow next" aria-label="Επόμενη">›</button>
   <div class="hero-inner"><div class="slides">
       <div class="slide on" data-i="0">
-        <div class="k">Γαστρεντερολόγος</div>
+        <div class="k">Ιατρείο</div>
         <h1>Φροντίδα με<br>σαφή βήματα.</h1>
         <p>Εξέταση, ενημέρωση και παρακολούθηση, με χρόνο για κάθε ερώτηση.</p>
         <div class="btns" style="margin-top:8px">
@@ -313,13 +319,15 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   </div>
 </div></section>
 
-<section><div class="w">
-  <div class="k">Εμπειρία ασθενών</div>
-  <h2>Τι λένε όσοι μας επισκέφθηκαν</h2>
-  <div class="quotes">
-<figure><blockquote>«Άκουσε τις απορίες μου πριν προτείνει οτιδήποτε.»</blockquote><figcaption>Μ. Π.</figcaption></figure><figure><blockquote>«Μου εξήγησε τα πάντα με ηρεμία και χωρίς βιασύνη.»</blockquote><figcaption>Μ. Π.</figcaption></figure><figure><blockquote>«Τήρησε ακριβώς την ώρα του ραντεβού.»</blockquote><figcaption>Ε. Ρ.</figcaption></figure>
+<section class="alt"><div class="w">
+  <div class="k">Η φιλοσοφία μας</div>
+  <h2>Πώς δουλεύουμε</h2>
+  <div class="phil">
+    <div class="ph"><b>01</b><h3>Ακούμε πρώτα</h3><p>Η επίσκεψη ξεκινά με το ιστορικό και τις δικές σας προτεραιότητες.</p></div>
+    <div class="ph"><b>02</b><h3>Εξηγούμε καθαρά</h3><p>Κάθε εύρημα και κάθε επιλογή εξηγείται με απλά λόγια, χωρίς βιασύνη.</p></div>
+    <div class="ph"><b>03</b><h3>Σχεδιάζουμε μαζί</h3><p>Το πλάνο προσαρμόζεται σε εσάς — όχι το αντίθετο.</p></div>
+    <div class="ph"><b>04</b><h3>Μένουμε δίπλα</h3><p>Επανέλεγχος σε προγραμματισμένο χρόνο με σαφείς οδηγίες.</p></div>
   </div>
-  <p style="font-size:.75rem;color:color-mix(in srgb,var(--ink) 50%,transparent);margin-top:20px">Ενδεικτικό περιεχόμενο.</p>
 </div></section>
 
 <section class="alt"><div class="w">
