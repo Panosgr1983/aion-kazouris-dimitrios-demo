@@ -203,6 +203,17 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   body{padding-bottom:96px}
   h2{margin-bottom:32px}
 }
+/* clinic + people grids */
+.clinic-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.clinic-grid figure{margin:0;border-radius:var(--r);overflow:hidden}
+.clinic-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.clinic-grid figure:hover img{transform:scale(1.05)}
+.clinic-grid .cl0{grid-column:span 2;grid-row:span 2}
+.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.people-grid figure{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.people-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.people-grid figure:hover img{transform:scale(1.04)}
+@media(max-width:900px){.clinic-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.clinic-grid .cl0{grid-column:span 2;grid-row:span 1}.people-grid{grid-template-columns:1fr}}
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));grid-auto-rows:180px;gap:12px}
 .gal figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
@@ -233,7 +244,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 </div></header>
 
 <section class="hero">
-  <div class="hero-bg"><img src="img/hero-ai.png" alt="" class="on" data-img="0"><img src="img/hero-2-ai.png" alt="" class="" data-img="1"><img src="img/hero-3-ai.png" alt="" class="" data-img="2"></div>
+  <div class="hero-bg"><img src="img/people-2-ai.png" alt="" class="on" data-img="0"><img src="img/hero-ai.png" alt="" class="" data-img="1"><img src="img/hero-2-ai.png" alt="" class="" data-img="2"></div>
   <button class="hero-arrow prev" aria-label="Προηγούμενη">‹</button>
   <button class="hero-arrow next" aria-label="Επόμενη">›</button>
   <div class="hero-inner"><div class="slides">
@@ -286,6 +297,14 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 
 <section><div class="w bio"><div><div class="k">Ο ιατρός</div><h2 style="margin-bottom:20px">Βιογραφικό</h2><p style="color:color-mix(in srgb,var(--ink) 78%,transparent)">Το ιατρείο λειτουργεί στο Γαλάτσι, με έμφαση στη σαφή ενημέρωση και την οργανωμένη φροντίδα κάθε ασθενούς.</p><div class="tl"><div><b>Σπουδές</b><small>Ιατρική Σχολή</small></div><div><b>Ειδίκευση</b><small>Εκπαίδευση στην ειδικότητα</small></div><div><b>Σήμερα</b><small>Συνεχής κλινική πράξη</small></div></div></div><div class="bio-img"><img src="img/space-ai.png" alt=""></div></div></section>
 
+<section><div class="w">
+  <div class="k">Ο γιατρός</div>
+  <h2>Πρόσωπο με πρόσωπο</h2>
+  <div class="people-grid">
+    <figure><img src="img/people-1-ai.png" alt="" loading="lazy"></figure><figure><img src="img/people-2-ai.png" alt="" loading="lazy"></figure><figure><img src="img/people-3-ai.png" alt="" loading="lazy"></figure>
+  </div>
+</div></section>
+
 <section class="alt"><div class="w">
   <div class="k">Η προσέγγιση</div>
   <h2>Πώς λειτουργεί η επίσκεψη</h2>
@@ -308,6 +327,15 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   <h2>Συχνές ερωτήσεις</h2>
   <div class="faq"><details><summary>Χρειάζομαι παραπεμπτικό;</summary><p>Για ιδιωτική επίσκεψη δεν απαιτείται. Αν χρησιμοποιείτε ασφαλιστικό φορέα, ρωτήστε τηλεφωνικά πριν το ραντεβού.</p></details><details><summary>Τι να έχω μαζί μου;</summary><p>Πρόσφατες εξετάσεις, λίστα φαρμάκων και τυχόν γνωματεύσεις από άλλους ιατρούς.</p></details><details><summary>Πόσο διαρκεί η επίσκεψη;</summary><p>Η πρώτη επίσκεψη διαρκεί 20 έως 30 λεπτά. Οι επανεξετάσεις συνήθως λιγότερο.</p></details><details><summary>Πόσο συχνά χρειάζεται επανέλεγχος;</summary><p>Εξαρτάται από τη διάγνωση. Το διάστημα ορίζεται σε κάθε επίσκεψη και καταγράφεται στις οδηγίες.</p></details><details><summary>Τι γίνεται σε επείγον περιστατικό;</summary><p>Επικοινωνήστε τηλεφωνικά. Αν δεν απαντήσει το ιατρείο, απευθυνθείτε σε εφημερεύον νοσοκομείο.</p></details><details><summary>Μπορώ να αλλάξω ραντεβού;</summary><p>Ναι, με έγκαιρη ενημέρωση ώστε η ώρα να δοθεί σε άλλον ασθενή.</p></details></div>
 
+</div></section>
+
+<section class="alt"><div class="w">
+  <div class="k">Ο χώρος μας</div>
+  <h2>Το ιατρείο μας</h2>
+  <p style="max-width:62ch;color:color-mix(in srgb,var(--ink) 74%,transparent);margin-bottom:36px">Περάστε από μια βόλτα στον χώρο όπου γίνονται οι επισκέψεις.</p>
+  <div class="clinic-grid">
+    <figure class="cl0"><img src="img/space-ai.png" alt="" loading="lazy"></figure><figure class="cl1"><img src="img/gallery-1-ai.png" alt="" loading="lazy"></figure><figure class="cl2"><img src="img/service-ai-3.png" alt="" loading="lazy"></figure><figure class="cl3"><img src="img/gallery-2-ai.png" alt="" loading="lazy"></figure>
+  </div>
 </div></section>
 
 <section><div class="w">
