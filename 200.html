@@ -177,6 +177,10 @@ summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-cont
 summary::after{content:'+';color:var(--accent);font-size:1.4rem;line-height:1}
 details[open] summary::after{content:'−'}
 details p{margin-top:14px;font-size:.95rem;color:color-mix(in srgb,var(--ink) 75%,transparent)}
+/* HERO πάντα σκούρο: το H1/subtitle είναι λευκό — με ανοιχτό paper γίνεται αόρατο (C09 1:1) */
+.hero{background:var(--ink)!important;color:var(--paper)!important}
+.hero .k{color:var(--accent2,var(--accent))!important;opacity:1}
+
 /* contact */
 .contact{background:var(--ink);color:var(--paper)}
 .contact h2{color:var(--paper)}
@@ -263,7 +267,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
           <a class="b1" href="tel:2102921778">Καλέστε τώρα</a>
           <a class="b2" href="#rantevou">Ραντεβού</a>
         </div>
-      </div><div class="dots"><button class="on" data-dot="0" aria-label="Διαφάνεια 1"></button><button class="" data-dot="1" aria-label="Διαφάνεια 2"></button><button class="" data-dot="2" aria-label="Διαφάνεια 3"></button></div></div></div><div class="hero-img"><img src="img/hero-ai.png" alt="Ενδεικτική απεικόνιση επαγγελματία υγείας σε ιατρείο" class="on" data-img="0"><img src="img/hero-2-ai.png" alt="Ενδεικτική απεικόνιση επαγγελματία σε διάδρομο κλινικής" class="" data-img="1"><img src="img/hero-3-ai.png" alt="Ενδεικτική απεικόνιση" class="" data-img="2"></div></section>
+      </div><div class="dots"><button class="on" data-dot="0" aria-label="Διαφάνεια 1"></button><button class="" data-dot="1" aria-label="Διαφάνεια 2"></button><button class="" data-dot="2" aria-label="Διαφάνεια 3"></button></div></div></div><div class="hero-img"><img src="img/hero-2-ai.png" alt="Ενδεικτική απεικόνιση επαγγελματία υγείας σε ιατρείο" class="on" data-img="0"><img src="img/hero-3-ai.png" alt="Ενδεικτική απεικόνιση επαγγελματία σε διάδρομο κλινικής" class="" data-img="1"><img src="img/hero-2-ai.png" alt="Ενδεικτική απεικόνιση" class="" data-img="2"></div></section>
 
 <div class="trust"><div class="w"><div><span>⏱</span><span>Πολυετής εμπειρία</span></div><div><span>📍</span><span>Γαλάτσι</span></div><div><span>✓</span><span>Εξειδικευμένη φροντίδα</span></div></div></div>
 
@@ -319,7 +323,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 
 <section style="padding:0"><div class="det-strip"><img src="img/detail-2-ai.png" alt="Ενδεικτική απεικόνιση λεπτομέρειας χώρου" loading="lazy"><img src="img/detail-3-ai.png" alt="Ενδεικτική απεικόνιση λεπτομέρειας χώρου" loading="lazy"></div></section>
 
-<section class="contact" id="ep"><div class="w">
+<section class="contact" id="ep" data-sec="contact"><div class="w"><div class="w">
   
   <div class="k">Επικοινωνία</div>
   <h2>Κλείστε το ραντεβού σας</h2>
